@@ -1,4 +1,5 @@
 # MSFS Planet
+<img width="1256" height="700" alt="image" src="https://github.com/user-attachments/assets/7ca6f00f-6b98-4035-a11f-efdad738ce09" />
 
 Your add-ons, your airports and your flights for **Microsoft Flight Simulator 2024**, in one Windows application: English, français, русский, español, italiano, Türkçe.
 

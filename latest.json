@@ -1,38 +1,62 @@
 {
- "version": "0.35.0",
- "url": "https://raw.githubusercontent.com/Piiiano/msfs-planet/app/MSFS.Planet.v0.35.0.zip",
- "sha256": "32a1994283a1957c14b4636eb46046a447d9cf152c38b680cc7fa4b1e2a76efd",
- "size": 34110958,
+ "version": "0.42.0",
+ "url": "https://raw.githubusercontent.com/Piiiano/msfs-planet/app/MSFS.Planet.v0.42.0.zip",
+ "sha256": "c74ec3917db8ce45a6eb9102d1735a14047d8368838d692045c58a71bbd18fbd",
+ "size": 37864955,
  "notes": {
   "en": [
-   "MSFS Planet updates itself: it looks for a new version at every start, and the button at the top does it whenever you want.",
-   "Maps: click any airport to see its name, its town, the local time and Zulu time.",
-   "The ICAO codes of the airports appear much earlier when you zoom in, and the names of the countries stay inside their borders."
+   "Four themes: Eclipse, X-Ray, Blackhole and Fractal Ice. Each has its own living background, its own effects and its own launch screen.",
+   "Home follows your flight: what is left to prepare, where you are in the air, then your landing, with an animated sky for the weather at both airports.",
+   "New, “My aircrafts”: every aircraft you fly comes there by itself, with its hours, its flights, the place where you left it and its 3D model.",
+   "Statistics made again from scratch: a globe with your routes, your records, your landings one by one. And a passport, stamped at every airport.",
+   "Better estimates of the top of climb, the top of descent and the arrival, in distance and in time. Turbulence is shown on the flight profile.",
+   "A flight or an aircraft you delete goes to the trash and can come back. Apps added to EXE.xml show up in your list of apps.",
+   "Lighter: the graphics card draws the 3D and the effects, and everything stops when another window is in front. Animations can be turned off in Settings."
   ],
   "fr": [
-   "MSFS Planet se met à jour tout seul : il cherche une nouvelle version à chaque démarrage, et le bouton en haut le fait quand vous voulez.",
-   "Cartes : cliquez sur n'importe quel aéroport pour voir son nom, sa ville, l'heure locale et l'heure zulu.",
-   "Les codes ICAO des aéroports apparaissent bien plus tôt en zoomant, et les noms des pays restent à l'intérieur de leurs frontières."
+   "Quatre thèmes : Eclipse, X-Ray, Blackhole et Fractal Ice. Chacun a son fond animé, ses effets et son écran de démarrage.",
+   "L'accueil suit votre vol : ce qu'il reste à préparer, où vous en êtes en l'air, puis votre atterrissage, avec un ciel animé pour la météo des deux aéroports.",
+   "Nouveau, « Mes avions » : chaque avion que vous pilotez s'y ajoute tout seul, avec ses heures, ses vols, l'endroit où vous l'avez laissé et son modèle 3D.",
+   "Statistiques entièrement refaites : un globe avec vos routes, vos records, vos atterrissages un par un. Et un passeport, tamponné à chaque aéroport.",
+   "Meilleures estimations de la fin de montée, du début de descente et de l'arrivée, en distance et en temps. Les turbulences apparaissent sur le profil du vol.",
+   "Un vol ou un avion supprimé va dans la corbeille et peut en revenir. Les applications ajoutées à EXE.xml apparaissent dans votre liste d'applications.",
+   "Plus léger : la carte graphique dessine la 3D et les effets, et tout s'arrête quand une autre fenêtre est devant. Les animations se coupent dans les Paramètres."
   ],
   "es": [
-   "MSFS Planet se actualiza solo: busca una nueva versión en cada inicio, y el botón de arriba lo hace cuando quieras.",
-   "Mapas: haz clic en cualquier aeropuerto para ver su nombre, su ciudad, la hora local y la hora zulú.",
-   "Los códigos ICAO de los aeropuertos aparecen mucho antes al acercar el mapa, y los nombres de los países se quedan dentro de sus fronteras."
+   "Cuatro temas: Eclipse, X-Ray, Blackhole y Fractal Ice. Cada uno tiene su fondo animado, sus efectos y su pantalla de inicio.",
+   "El inicio sigue tu vuelo: lo que queda por preparar, dónde estás en el aire y después tu aterrizaje, con un cielo animado para el tiempo de los dos aeropuertos.",
+   "Nuevo, «Mis aviones»: cada avión que pilotas se añade solo, con sus horas, sus vuelos, el lugar donde lo dejaste y su modelo 3D.",
+   "Estadísticas rehechas por completo: un globo con tus rutas, tus récords, tus aterrizajes uno a uno. Y un pasaporte, sellado en cada aeropuerto.",
+   "Mejores estimaciones del final del ascenso, del inicio del descenso y de la llegada, en distancia y en tiempo. Las turbulencias aparecen en el perfil del vuelo.",
+   "Un vuelo o un avión que eliminas va a la papelera y puede volver. Las aplicaciones añadidas a EXE.xml aparecen en tu lista de aplicaciones.",
+   "Más ligero: la tarjeta gráfica dibuja el 3D y los efectos, y todo se detiene cuando hay otra ventana delante. Las animaciones se pueden quitar en los ajustes."
   ],
   "it": [
-   "MSFS Planet si aggiorna da solo: cerca una nuova versione a ogni avvio, e il pulsante in alto lo fa quando vuoi.",
-   "Mappe: clicca su un aeroporto per vedere il suo nome, la città, l'ora locale e l'ora zulu.",
-   "I codici ICAO degli aeroporti appaiono molto prima quando ingrandisci, e i nomi dei paesi restano dentro i loro confini."
+   "Quattro temi: Eclipse, X-Ray, Blackhole e Fractal Ice. Ognuno ha il suo sfondo animato, i suoi effetti e la sua schermata di avvio.",
+   "La home segue il tuo volo: cosa resta da preparare, dove sei in aria, poi il tuo atterraggio, con un cielo animato per il meteo dei due aeroporti.",
+   "Novità, «I miei aerei»: ogni aereo che piloti si aggiunge da solo, con le sue ore, i suoi voli, il posto dove l'hai lasciato e il suo modello 3D.",
+   "Statistiche rifatte da zero: un globo con le tue rotte, i tuoi record, i tuoi atterraggi uno per uno. E un passaporto, timbrato in ogni aeroporto.",
+   "Stime migliori della fine della salita, dell'inizio della discesa e dell'arrivo, in distanza e in tempo. Le turbolenze appaiono sul profilo del volo.",
+   "Un volo o un aereo eliminato va nel cestino e può tornare. Le app aggiunte a EXE.xml appaiono nel tuo elenco di app.",
+   "Più leggero: la scheda grafica disegna il 3D e gli effetti, e tutto si ferma quando c'è un'altra finestra davanti. Le animazioni si possono togliere nelle impostazioni."
   ],
   "ru": [
-   "MSFS Planet обновляется сам: он ищет новую версию при каждом запуске, а кнопка вверху делает это, когда вы захотите.",
-   "Карты: нажмите на любой аэропорт, чтобы увидеть его название, город, местное время и время зулу.",
-   "Коды ICAO аэропортов появляются при приближении гораздо раньше, а названия стран не выходят за их границы."
+   "Четыре темы: Eclipse, X-Ray, Blackhole и Fractal Ice. У каждой свой живой фон, свои эффекты и свой экран запуска.",
+   "Главная страница следит за вашим рейсом: что осталось подготовить, где вы в воздухе, затем ваша посадка, с анимированным небом по погоде обоих аэропортов.",
+   "Новое, «Мои самолёты»: каждый самолёт, на котором вы летаете, добавляется сам, с часами, рейсами, местом стоянки и 3D-моделью.",
+   "Статистика сделана заново: глобус с вашими маршрутами, ваши рекорды, все посадки одна за другой. И паспорт со штампом каждого аэропорта.",
+   "Точнее расчёт конца набора, начала снижения и прибытия, по расстоянию и по времени. Турбулентность видна на профиле полёта.",
+   "Удалённый рейс или самолёт попадает в корзину, и его можно вернуть. Программы, добавленные в EXE.xml, появляются в списке ваших программ.",
+   "Легче: 3D и эффекты рисует видеокарта, и всё останавливается, когда впереди другое окно. Анимации можно отключить в настройках."
   ],
   "tr": [
-   "MSFS Planet kendini günceller: her açılışta yeni sürüm arar, üstteki düğme de bunu istediğiniz zaman yapar.",
-   "Haritalar: adını, şehrini, yerel saati ve Zulu saatini görmek için herhangi bir havalimanına tıklayın.",
-   "Havalimanlarının ICAO kodları yakınlaştırırken çok daha erken görünür, ülke adları da kendi sınırlarının içinde kalır."
+   "Dört tema: Eclipse, X-Ray, Blackhole ve Fractal Ice. Her birinin kendi hareketli arka planı, kendi efektleri ve kendi açılış ekranı var.",
+   "Ana sayfa uçuşunuzu izler: hazırlanacak ne kaldı, havada neredesiniz, ardından inişiniz; iki havalimanının hava durumu için hareketli bir gökyüzüyle.",
+   "Yeni, “Uçaklarım”: uçtuğunuz her uçak saatleri, uçuşları, bıraktığınız yer ve 3D modeliyle birlikte kendiliğinden eklenir.",
+   "İstatistikler baştan yapıldı: rotalarınızı gösteren bir küre, rekorlarınız, tek tek inişleriniz. Ayrıca her havalimanında damgalanan bir pasaport.",
+   "Tırmanış sonu, alçalma başlangıcı ve varış için mesafe ve süre olarak daha iyi tahminler. Türbülans uçuş profilinde gösterilir.",
+   "Sildiğiniz bir uçuş ya da uçak çöp kutusuna gider ve geri gelebilir. EXE.xml'e eklenen uygulamalar uygulama listenizde görünür.",
+   "Daha hafif: 3D'yi ve efektleri ekran kartı çizer, önde başka bir pencere varken her şey durur. Animasyonlar Ayarlar'dan kapatılabilir."
   ]
  }
 }

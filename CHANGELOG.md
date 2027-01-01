@@ -1,7 +1,5 @@
 # What is new
 
-🇬🇧 [English](#v0420) · 🇫🇷 [Français](#v0420-en-français)
-
 ## v0.42.0
 
 *January 1, 2027*

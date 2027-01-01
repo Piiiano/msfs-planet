@@ -45,49 +45,6 @@
 - The 3D aircraft, the Earth and the effects are drawn by the graphics card. Without a suitable one, the processor still draws the 3D aircraft and the Earth.
 - The whole code was read again and dozens of bugs were fixed: versions of add-ons linked to Flightsim.to, pictures of the 737-800 and the 737 MAX, texts cut in small windows, Turkish capitals…
 
-## v0.42.0 en français
-
-*1er janvier 2027*
-
-**La plus grosse mise à jour jusqu'ici.** Quatre thèmes, un accueil qui suit votre vol, un hangar pour vos avions, des statistiques entièrement refaites, et une application bien plus légère.
-
-### 🎨 Quatre thèmes
-- **Eclipse**, **X-Ray**, **Blackhole** et **Fractal Ice** : chacun a son fond animé, ses effets et son écran de démarrage.
-- Tout bouge, sans gêner vos images par seconde : dès qu'une autre fenêtre est devant (MSFS, par exemple), toutes les animations s'arrêtent.
-- Les animations se coupent dans les Paramètres, où vous pouvez aussi changer la taille des textes.
-
-### 🏠 L'accueil suit votre vol
-- **Avant :** ce qui est prêt et ce qui manque pour votre vol (scène, profil GSX, AIRAC, livrée).
-- **En l'air :** où vous en êtes, les heures prévues et réelles, et un profil du vol à survoler n'importe où pour lire l'heure, l'altitude et la vitesse. Les turbulences y apparaissent.
-- **Après :** votre atterrissage, et le temps gagné ou perdu par rapport au plan.
-- La météo des deux aéroports prend vie : soleil, nuages, pluie, neige, orages, brouillard.
-- Pas de plan ? Il vous propose un **vrai vol**, selon vos filtres. Une fois posé, il vous propose de repartir du même aéroport, avec le même avion.
-
-### ✈️ Mes avions (nouveau)
-- Chaque avion que vous pilotez s'y ajoute tout seul : ses heures, ses vols, ses atterrissages et l'endroit où vous l'avez laissé.
-- Sa photo, et son modèle 3D quand sa livrée est installée.
-- Corrigez une immatriculation, un modèle ou une compagnie, créez vos propres compagnies, choisissez leur logo.
-
-### 📊 Statistiques et passeport
-- Un globe avec vos routes, vos atterrissages un par un, vos altitudes, votre ponctualité et vos records. Chaque bulle ouvre son détail.
-- Un **passeport**, tamponné à chaque aéroport où vous vous posez.
-
-### 🗺️ Vol en direct
-- Meilleures estimations de la fin de montée, du début de descente et de l'arrivée, maintenant en distance **et** en temps. Les points réellement passés sont marqués sur la carte.
-- La partie d'une arrivée que vous n'avez pas suivie reste visible, en gris pâle.
-- Un bouton « Suivre l'avion » sur les cartes, et « Voir la carte en direct » sur les cartes du plan pendant le vol.
-- Le vol s'enregistre tout seul quand vous quittez MSFS ou revenez à son menu.
-
-### 🧰 Addons et outils
-- Un vol ou un avion supprimé va dans la corbeille, et peut en revenir.
-- Une application ajoutée à EXE.xml apparaît dans votre liste d'applications, avec ses interrupteurs pour l'ouvrir et la fermer avec MSFS.
-- Le nombre de fichiers encore stockés s'affiche à côté de Téléchargements.
-- Les sauvegardes gardent maintenant les préréglages de commandes choisis pour vos avions, et vos images. Des réglages abîmés reviennent tout seuls depuis la dernière sauvegarde.
-
-### ⚡ Plus légère et plus solide
-- L'avion 3D, la Terre et les effets sont dessinés par la carte graphique. Sans carte adaptée, le processeur dessine encore l'avion 3D et la Terre.
-- Tout le code a été relu et des dizaines de bugs sont corrigés : versions des addons liés à Flightsim.to, photos des 737-800 et des 737 MAX, textes coupés dans les petites fenêtres, majuscules turques…
-
 ## v0.35.0
 
 *December 29, 2026*
